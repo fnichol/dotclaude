@@ -11,6 +11,12 @@
     "source": "github",
     "updated": "2026-11-26"
   },
+  "ponytail": {
+    "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+    "repo": "DietrichGebert/ponytail",
+    "source": "github",
+    "updated": "2026-12-23"
+  },
   "superpowers-marketplace": {
     "commit": "808dc47aad045c1cc1181c96e5fbae101461f69f",
     "repo": "obra/superpowers-marketplace",

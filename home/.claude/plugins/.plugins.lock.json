@@ -14,6 +14,11 @@
     "marketplace": "fnichol-plugins",
     "updated": "2026-11-26"
   },
+  "ponytail": {
+    "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+    "marketplace": "ponytail",
+    "updated": "2026-12-23"
+  },
   "rust-analyzer-lsp": {
     "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
     "marketplace": "claude-plugins-official",
